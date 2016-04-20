@@ -27,3 +27,5 @@
   + [Eliminar cita](#)
 + [**Acabament**](#)
   + [Sortir](#)
++ [**Errors**](#)
+  + [Error](#)
