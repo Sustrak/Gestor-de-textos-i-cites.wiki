@@ -28,5 +28,4 @@
   + [Eliminar cita](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Cites#eliminar-cita)
 + [**Acabament**](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Acabament#acabament)
   + [Sortir](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Acabament#sortida)
-+ [**Errors**](#)
-  + [Error](#)
++ [**Errors**](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Errors)
