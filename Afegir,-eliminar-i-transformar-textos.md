@@ -21,7 +21,7 @@ Permet seleccionar l’únic text que conté les paraules **{paraula1, paraula
 tant en el tı́tol, com en l’autor, com en el contingut. Si hi ha més d’un text
 que les contingui o no n’hi ha cap, es considera que no es compleixen els
 requeriments de la comanda i, en en aquest cas, s’ha de produir un missatge
-d’error tal com s’indica en la secció [error](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Error).  
+d’error tal com s’indica en la secció [error](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Errors).  
 En general, ens referirem a l’últim text seleccionat amb la comanda triar text amb l’expressió _últim text triat_.
 
 ## Eliminar text
