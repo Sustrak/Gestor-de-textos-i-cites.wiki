@@ -28,3 +28,8 @@ En general, ens referirem a l’últim text seleccionat amb la comanda triar te
     eliminar text
 Elimina del sistema l'últim text triat.
 
+## Substitueix
+    substitueix "<paraula1>" per "<paraula2>"
+Canvia totes les aparicions de <paraula1> per <paraula2> en l’últim text
+triat.
+
