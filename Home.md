@@ -25,5 +25,5 @@
   + [Cites](#)
   + [Totes cites](#)
   + [Eliminar cita](#)
-+[**Acabament**](#)
++ [**Acabament**](#)
   + [Sortir](#)
