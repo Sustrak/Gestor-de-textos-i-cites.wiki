@@ -5,7 +5,7 @@
     autor "<autor>" 
     <contingut>
     ****
-Afegeix un text al sistema amb un titol, un autor i un contigut. Concretament, el titol esta format per una o mes frases amb la particularitat que l’u ́ltima frase no t ́e per que acabar amb punt, signe d’exclamacio o interrogant. L’autor  ́es una sequencia de paraules sense signes de puntuacio; aquesta sequencia cont ́e nom i cognoms d’una sola persona.
+Afegeix un text al sistema amb un titol, un autor i un contigut. Concretament, el titol esta format per una o mes frases amb la particularitat que l’última frase no té per que acabar amb punt, signe d’exclamació o interrogant. L’autor  ́es una sequencia de paraules sense signes de puntuació; aquesta seqüència conté el nom i cognoms d’una sola persona.
 
     afegir text "La ciencia. Su metodo y su filosofia"
     autor "Mario Bunge"
