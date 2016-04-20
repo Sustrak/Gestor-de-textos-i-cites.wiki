@@ -1,9 +1,9 @@
 ## Comandes  
 
 + [**Afegir, eliminar i transformar textos**](#)
-  + [Afegir text](#)
-  + [Triar text](#)
-  + [Eliminar text](#)
+  + [Afegir text](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Afegir,-eliminar-i-transformar-textos#afegir-text)
+  + [Triar text](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Afegir,-eliminar-i-transformar-textos#triar-text)
+  + [Eliminar text](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Afegir,-eliminar-i-transformar-textos#eliminar-text)
   + [Substitueix](#)
 
 + [**Consultar informació en textos**](#)
