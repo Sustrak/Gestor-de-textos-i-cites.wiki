@@ -17,7 +17,7 @@
   + [Nombre de frases](#)
   + [Nombre de paraules](#)
   + [Taula de frequencies](#)
-  + [Frases expresio](#)
+  + [Frases expressió](#)
   + [Frases paraules](#)
 + [**Cites**](#)
   + [Afegir cita](#)
