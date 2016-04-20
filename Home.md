@@ -16,7 +16,7 @@
   + [Frases x y](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Consultar-informacio-en-textos#frases-x-y)
   + [Nombre de frases](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Consultar-informacio-en-textos#nombre-de-frases)
   + [Nombre de paraules](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Consultar-informacio-en-textos#nombre-de-paraules)
-  + [Taula de frequencies](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Consultar-informacio-en-textos#taula-de-frequencies)
+  + [Taula de frequencies](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Consultar-informacio-en-textos#taula-de-freq%C3%BC%C3%A8ncies)
   + [Frases expressió](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Consultar-informacio-en-textos#frases-expressi%C3%B3)
   + [Frases paraules](https://github.com/Sustrak/Gestor-de-textos-i-cites/wiki/Consultar-informacio-en-textos#frases-paraules)
 + [**Cites**](#)
