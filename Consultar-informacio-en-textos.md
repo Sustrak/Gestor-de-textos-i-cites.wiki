@@ -52,9 +52,6 @@ mostra totes les paraules del contingut del text ordenades decreixentment
 per freqüència (per a cada paraula la cadena que la representa i la seva
 freqüència) de l’últim text triat. En cas d’empat de freqüència les paraules
 s’ordenen creixement, primer per llargada i després alfabèticament.
-També podrem consultar les frases que compleixen una expressió booleana de paraules. Formalment, una expressió booleana de paraules és:  
-1. Un conjunt de paraules  
-2. Una expressió de la forma (e1 & e2) o bé (e1 | e2) on e1 i e2 són expressions booleanes de paraules.
 
 ## Frases expressió
     frases <expressió> ?
